@@ -57,6 +57,3 @@ Interested in opportunities in **Embedded Systems Engineering and Firmware Devel
 
 ### ⚡ **BUILD • CODE • DEBUG • INNOVATE**
 
----
-
-### ⚡ **BUILD • CODE • DEBUG • INNOVATE**
