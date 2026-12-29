@@ -51,7 +51,11 @@ Interested in opportunities in **Embedded Systems Engineering and Firmware Devel
 | Platform | Profile |
 |:---|:---|
 | 💻 **GitHub** | [@SUDHEER74](https://github.com/SUDHEER74) |
-| 💼 **LinkedIn** | [Connect with me](YOUR_LINKEDIN_URL) |
+| 💼 **LinkedIn** | [Sudheer Nandipati](https://www.linkedin.com/in/sudheer-nandipati-000ba628b/) |
+
+---
+
+### ⚡ **BUILD • CODE • DEBUG • INNOVATE**
 
 ---
 
